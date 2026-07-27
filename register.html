@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create an Account</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="auth-container">
+    <div class="auth-header">
+      <h1>Create Account</h1>
+      <p>Join us today! Please fill in the details below.</p>
+    </div>
+
+    <form class="auth-form" id="registerForm">
+      <div class="form-group">
+        <label for="fullname">Full Name</label>
+        <input type="text" id="fullname" class="form-input" placeholder="John Doe" required>
+        <span class="error-message" id="fullnameError">Please enter your full name.</span>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email Address</label>
+        <input type="email" id="email" class="form-input" placeholder="name@example.com" required>
+        <span class="error-message" id="emailError">Please enter a valid email.</span>
+      </div>
+
+      <div class="form-group">
+        <label for="password">Password</label>
+        <input type="password" id="password" class="form-input" placeholder="••••••••" required minlength="6">
+        <span class="error-message" id="passwordError">Password must be at least 6 characters.</span>
+      </div>
+
+      <div class="form-group">
+        <label for="confirmPassword">Confirm Password</label>
+        <input type="password" id="confirmPassword" class="form-input" placeholder="••••••••" required>
+        <span class="error-message" id="confirmError">Passwords do not match.</span>
+      </div>
+
+      <button type="submit" class="btn-submit">Sign Up</button>
+    </form>
+
+    <div class="auth-footer">
+      Already have an account? <a href="index.html">Sign In</a>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
